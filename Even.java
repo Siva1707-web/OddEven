@@ -55,14 +55,14 @@ class Even {
 		evenodd e3 = new evenodd();
 		evenodd e4 = new evenodd();
 
-		e1.sample1();
+		e1.sample1(); //sample1
 		
-		e2.sample2(7);
+		e2.sample2(7); //sample2
 
 		String result1 = e3.sample3(8);
-		System.out.println(result1);
+		System.out.println(result1); //sample3
 
 		String result2 = e4.sample4();
-		System.out.println(result2);
+		System.out.println(result2); //sample4
 	}
 }
